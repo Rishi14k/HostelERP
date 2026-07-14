@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "5ualul1mqjgv37h",
+    "userId": "nziz4b5mqjgv37c",
+    "fullName": "Rohan Sharma",
+    "village": "Palampur",
+    "homeAddress": "123 Pine Street, Palampur, HP",
+    "course": "B.Tech Computer Science",
+    "collegeName": "Govt Engineering College",
+    "otherCourseOrJobPlace": "",
+    "joiningYear": 2024,
+    "joiningMonth": "August",
+    "mobileNumber": "9876543210",
+    "parentsMobileNumber": "9876543211",
+    "drivingLicense": true,
+    "roomNumber": "A-102",
+    "photoUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150",
+    "status": "active",
+    "createdAt": "2026-06-18T12:18:52.544Z",
+    "updatedAt": "2026-06-18T12:18:52.544Z"
+  },
+  {
+    "_id": "1hk3o2omqjgv37q",
+    "userId": "rn0dqk1mqjgv37f",
+    "fullName": "Alex Carter",
+    "village": "Solan",
+    "homeAddress": "45 Oak Lane, Solan, HP",
+    "course": "MCA Applications",
+    "collegeName": "Shoolini Institute",
+    "otherCourseOrJobPlace": "Part-time Web Dev Intern",
+    "joiningYear": 2025,
+    "joiningMonth": "January",
+    "mobileNumber": "8765432109",
+    "parentsMobileNumber": "8765432100",
+    "drivingLicense": false,
+    "roomNumber": "B-205",
+    "photoUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+    "status": "active",
+    "createdAt": "2026-06-18T12:18:52.550Z",
+    "updatedAt": "2026-06-18T12:18:52.550Z"
+  }
+]

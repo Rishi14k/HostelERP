@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "wgjo3gcmqjgv382",
+    "title": "Clean Common Room Refuse Bin",
+    "description": "Empty and wash the plastic waste disposal bin in the Block A common room.",
+    "assignedTo": "nziz4b5mqjgv37c",
+    "priority": "low",
+    "dueDate": "2026-06-19T12:18:52.561Z",
+    "status": "pending",
+    "createdAt": "2026-06-18T12:18:52.562Z",
+    "updatedAt": "2026-06-18T12:18:52.562Z"
+  },
+  {
+    "_id": "qh6a3kkmqjgv385",
+    "title": "Arrange Library Book Racks",
+    "description": "Sort the journals and textbooks in the reference room by date and category code.",
+    "assignedTo": "rn0dqk1mqjgv37f",
+    "priority": "medium",
+    "dueDate": "2026-06-21T12:18:52.564Z",
+    "status": "in_progress",
+    "createdAt": "2026-06-18T12:18:52.565Z",
+    "updatedAt": "2026-06-18T12:18:52.565Z"
+  }
+]

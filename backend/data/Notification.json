@@ -1,0 +1,48 @@
+[
+  {
+    "_id": "zc0r9dfmqjgv38y",
+    "userId": "nziz4b5mqjgv37c",
+    "title": "Welcome to Hostel ERP Portal",
+    "message": "Your student profile is active. You can log leaves and track chore duties online.",
+    "type": "system",
+    "isRead": false,
+    "createdAt": "2026-06-18T12:18:52.594Z",
+    "updatedAt": "2026-06-18T12:18:52.594Z"
+  },
+  {
+    "_id": "mk8ohw4mqjh1d1c",
+    "userId": "568bu4vmqjgv374",
+    "title": "New Announcement",
+    "message": "A new circular titled \"Solar Installtion\" has been published. Check announcements feed!",
+    "type": "announcement",
+    "createdAt": "2026-06-18T12:23:45.216Z",
+    "updatedAt": "2026-06-18T12:23:45.216Z"
+  },
+  {
+    "_id": "h17i16cmqjh1d1e",
+    "userId": "nziz4b5mqjgv37c",
+    "title": "New Announcement",
+    "message": "A new circular titled \"Solar Installtion\" has been published. Check announcements feed!",
+    "type": "announcement",
+    "createdAt": "2026-06-18T12:23:45.218Z",
+    "updatedAt": "2026-06-18T12:23:45.218Z"
+  },
+  {
+    "_id": "ncydy41mqjh1d1g",
+    "userId": "rn0dqk1mqjgv37f",
+    "title": "New Announcement",
+    "message": "A new circular titled \"Solar Installtion\" has been published. Check announcements feed!",
+    "type": "announcement",
+    "createdAt": "2026-06-18T12:23:45.220Z",
+    "updatedAt": "2026-06-18T12:23:45.220Z"
+  },
+  {
+    "_id": "2cdgggkmqjh4skc",
+    "userId": "nziz4b5mqjgv37c",
+    "title": "Leave request APPROVED",
+    "message": "Your leave request to HOme has been approved. Remarks: Enjoy family function",
+    "type": "leave",
+    "createdAt": "2026-06-18T12:26:25.308Z",
+    "updatedAt": "2026-06-18T12:26:25.308Z"
+  }
+]

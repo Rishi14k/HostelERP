@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "yiyh185mqjgv37s",
+    "studentId": "5ualul1mqjgv37h",
+    "reason": "Sisters wedding ceremony",
+    "fromDate": "2026-06-20T12:18:52.551Z",
+    "toDate": "2026-06-23T12:18:52.551Z",
+    "destination": "Palampur",
+    "emergencyContact": "9876543211",
+    "status": "pending",
+    "createdAt": "2026-06-18T12:18:52.552Z",
+    "updatedAt": "2026-06-18T12:18:52.552Z"
+  },
+  {
+    "_id": "5sd5jh3mqjgv37u",
+    "studentId": "1hk3o2omqjgv37q",
+    "reason": "Viral fever checkup at home",
+    "fromDate": "2026-06-14T12:18:52.553Z",
+    "toDate": "2026-06-17T12:18:52.554Z",
+    "destination": "Solan",
+    "emergencyContact": "8765432100",
+    "status": "approved",
+    "remarks": "Granted. Take care of your health.",
+    "actedBy": "xcxy6ywmqjgv379",
+    "createdAt": "2026-06-18T12:18:52.554Z",
+    "updatedAt": "2026-06-18T12:18:52.554Z"
+  },
+  {
+    "_id": "j4kopc1mqjh3ji3",
+    "studentId": "5ualul1mqjgv37h",
+    "reason": "Going home for family function",
+    "fromDate": "2026-06-15T00:00:00.000Z",
+    "toDate": "2026-06-20T00:00:00.000Z",
+    "destination": "HOme",
+    "emergencyContact": "7201071233",
+    "status": "approved",
+    "createdAt": "2026-06-18T12:25:26.907Z",
+    "updatedAt": "2026-06-18T12:26:25.303Z",
+    "remarks": "Enjoy family function",
+    "actedBy": "xcxy6ywmqjgv379"
+  }
+]

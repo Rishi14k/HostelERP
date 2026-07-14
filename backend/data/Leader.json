@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "augz5vcmqjgv38s",
+    "name": "Rohan Sharma",
+    "role": "Mess Prefect",
+    "contactNumber": "9876543210",
+    "duration": "July 2025 - Present",
+    "createdAt": "2026-06-18T12:18:52.588Z",
+    "updatedAt": "2026-06-18T12:18:52.588Z"
+  },
+  {
+    "_id": "7x5q186mqjgv38u",
+    "name": "Vikram Aditya",
+    "role": "Sports Coordinator",
+    "contactNumber": "9123456789",
+    "duration": "Jan 2025 - Present",
+    "createdAt": "2026-06-18T12:18:52.590Z",
+    "updatedAt": "2026-06-18T12:18:52.590Z"
+  }
+]

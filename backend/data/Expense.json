@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "vor70rmmqjgv388",
+    "date": "2026-06-08T12:18:52.566Z",
+    "category": "milk",
+    "description": "Monthly milk canisters supply (June)",
+    "amount": 450,
+    "addedBy": "568bu4vmqjgv374",
+    "createdAt": "2026-06-18T12:18:52.568Z",
+    "updatedAt": "2026-06-18T12:18:52.568Z"
+  },
+  {
+    "_id": "15y2kwxmqjgv38h",
+    "date": "2026-06-13T12:18:52.576Z",
+    "category": "electricity",
+    "description": "State Electricity Board Bill - Block A & B",
+    "amount": 980,
+    "addedBy": "568bu4vmqjgv374",
+    "createdAt": "2026-06-18T12:18:52.577Z",
+    "updatedAt": "2026-06-18T12:18:52.577Z"
+  },
+  {
+    "_id": "dt2mw7nmqjgv38l",
+    "date": "2026-06-16T12:18:52.580Z",
+    "category": "vegetables",
+    "description": "Fresh vegetables for hostel mess catering",
+    "amount": 180,
+    "addedBy": "568bu4vmqjgv374",
+    "createdAt": "2026-06-18T12:18:52.581Z",
+    "updatedAt": "2026-06-18T12:18:52.581Z"
+  },
+  {
+    "_id": "gjjpr4umqjgv38n",
+    "date": "2026-06-17T12:18:52.582Z",
+    "category": "maintenance",
+    "description": "Plumbing fittings & ceiling valve repairs",
+    "amount": 75,
+    "addedBy": "568bu4vmqjgv374",
+    "createdAt": "2026-06-18T12:18:52.583Z",
+    "updatedAt": "2026-06-18T12:18:52.583Z"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "_id": "93yvh6jmqjgw6vc",
+    "userId": "568bu4vmqjgv374",
+    "action": "LOGIN",
+    "details": "User logged in from IP: ::1",
+    "createdAt": "2026-06-18T12:19:43.944Z",
+    "updatedAt": "2026-06-18T12:19:43.946Z"
+  },
+  {
+    "_id": "d6c55snmqjgz9v3",
+    "userId": "xcxy6ywmqjgv379",
+    "action": "LOGIN",
+    "details": "User logged in from IP: ::1",
+    "createdAt": "2026-06-18T12:22:07.791Z",
+    "updatedAt": "2026-06-18T12:22:07.791Z"
+  },
+  {
+    "_id": "syolxnmmqjh1d1i",
+    "userId": "xcxy6ywmqjgv379",
+    "action": "CREATE_ANNOUNCEMENT",
+    "details": "Created announcement \"Solar Installtion\"",
+    "createdAt": "2026-06-18T12:23:45.222Z",
+    "updatedAt": "2026-06-18T12:23:45.222Z"
+  },
+  {
+    "_id": "6e3fre8mqjh1ung",
+    "userId": "nziz4b5mqjgv37c",
+    "action": "LOGIN",
+    "details": "User logged in from IP: ::1",
+    "createdAt": "2026-06-18T12:24:08.044Z",
+    "updatedAt": "2026-06-18T12:24:08.044Z"
+  },
+  {
+    "_id": "648ol0amqjh3ji5",
+    "userId": "nziz4b5mqjgv37c",
+    "action": "APPLY_LEAVE",
+    "details": "Student Rohan Sharma applied for leave to HOme",
+    "createdAt": "2026-06-18T12:25:26.909Z",
+    "updatedAt": "2026-06-18T12:25:26.909Z"
+  },
+  {
+    "_id": "h3tdbx7mqjh4cqz",
+    "userId": "xcxy6ywmqjgv379",
+    "action": "LOGIN",
+    "details": "User logged in from IP: ::1",
+    "createdAt": "2026-06-18T12:26:04.811Z",
+    "updatedAt": "2026-06-18T12:26:04.811Z"
+  },
+  {
+    "_id": "xbrlcjjmqjh4skf",
+    "userId": "xcxy6ywmqjgv379",
+    "action": "RESOLVE_LEAVE",
+    "details": "APPROVED leave request for Student ID 5ualul1mqjgv37h",
+    "createdAt": "2026-06-18T12:26:25.311Z",
+    "updatedAt": "2026-06-18T12:26:25.311Z"
+  }
+]

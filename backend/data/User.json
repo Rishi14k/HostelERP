@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "568bu4vmqjgv374",
+    "email": "admin@hostel.com",
+    "password": "$2a$10$TLmML/gcgVVqeOqR95J6GOyAxnONlqPFVgnSlCnBGxzaC76xe4ZWm",
+    "role": "admin",
+    "isActive": true,
+    "createdAt": "2026-06-18T12:18:52.528Z",
+    "updatedAt": "2026-06-18T12:18:52.530Z"
+  },
+  {
+    "_id": "xcxy6ywmqjgv379",
+    "email": "leader@hostel.com",
+    "password": "$2a$10$baPLTaIjcwhoh8AmCEyjZeK4ftbasuA1vT8Fpl8uzJ6yQpsQTHSda",
+    "role": "leader",
+    "isActive": true,
+    "createdAt": "2026-06-18T12:18:52.533Z",
+    "updatedAt": "2026-06-18T12:18:52.533Z"
+  },
+  {
+    "_id": "nziz4b5mqjgv37c",
+    "email": "student@hostel.com",
+    "password": "$2a$10$IgZ9np24/1iAfqdn.AOVUe5J.dnIGrWdu5lMK233Ita9t8u/zPmJG",
+    "role": "student",
+    "isActive": true,
+    "createdAt": "2026-06-18T12:18:52.536Z",
+    "updatedAt": "2026-06-18T12:18:52.536Z"
+  },
+  {
+    "_id": "rn0dqk1mqjgv37f",
+    "email": "alex@hostel.com",
+    "password": "$2a$10$ESQm0SnOk85XijSTIMDwYuYq8U1475yvcAi0IMomlVr9p5x7ZePhe",
+    "role": "student",
+    "isActive": true,
+    "createdAt": "2026-06-18T12:18:52.539Z",
+    "updatedAt": "2026-06-18T12:18:52.539Z"
+  }
+]

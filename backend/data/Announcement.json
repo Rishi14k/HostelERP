@@ -1,0 +1,31 @@
+[
+  {
+    "_id": "cbl8x0mmqjgv37x",
+    "title": "Annual Hostel General Meetup",
+    "description": "All students are requested to gather in the central mess hall this Saturday at 7:00 PM for the annual review and discussion with Trust Members.",
+    "category": "general",
+    "createdBy": "568bu4vmqjgv374",
+    "createdDate": "2026-06-17T12:18:52.555Z",
+    "createdAt": "2026-06-18T12:18:52.557Z",
+    "updatedAt": "2026-06-18T12:18:52.557Z"
+  },
+  {
+    "_id": "b5jdku7mqjgv381",
+    "title": "Water Supply Maintenance Schedule",
+    "description": "Due to overhead tank cleaning, water supply will be closed tomorrow from 9:00 AM to 1:00 PM. Please store water in advance.",
+    "category": "maintenance",
+    "createdBy": "xcxy6ywmqjgv379",
+    "createdDate": "2026-06-16T12:18:52.558Z",
+    "createdAt": "2026-06-18T12:18:52.561Z",
+    "updatedAt": "2026-06-18T12:18:52.561Z"
+  },
+  {
+    "_id": "nnl5dexmqjh1d19",
+    "title": "Solar Installtion",
+    "description": "Installed solar pannel in hostel",
+    "category": "event",
+    "createdBy": "xcxy6ywmqjgv379",
+    "createdAt": "2026-06-18T12:23:45.213Z",
+    "updatedAt": "2026-06-18T12:23:45.213Z"
+  }
+]
